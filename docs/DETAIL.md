@@ -1,0 +1,1 @@
+![A yellow Naiba pet walking beside an open settings window with image thumbnails per state, including the dejected built-in dragged pose, enable buttons on each image, and voice controls for the pet's states, on a warm-yellow DeepSeek Harness interface](preview.svg)
