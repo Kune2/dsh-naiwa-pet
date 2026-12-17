@@ -1,6 +1,6 @@
 {
   "name": "dsh-naiwa-pet",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "description": "A warm milk-yellow theme and a customizable Naiwa desktop pet for DeepSeek Harness, with autonomous movement settings, image and voice pools, built-in voices enabled by checkbox (any number, including none), a second built-in idle image from the user's saved cutout, configurable Laughing and conversation Notice events, background notice audio, local image cutout, a gentle drag sway, and home wallpaper with adjustable coverage across the home and sidebars.",
   "license": "MIT",
   "repository": {
